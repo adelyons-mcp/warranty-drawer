@@ -1,0 +1,13 @@
+{
+  "name": "warranty-drawer",
+  "version": "1.0.0",
+  "description": "Ask which warranties end soon, what you own by category or brand, serial numbers and possible recalls. Your own Warranty Drawer data, read-only; connect with a one-time code from the Warranty Drawer app. By Adelyons.",
+  "mcpServers": {
+    "warrantydrawer": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/warrantydrawer/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
