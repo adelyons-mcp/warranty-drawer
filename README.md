@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/warranty-drawer
 1. In the Warranty Drawer app, open **Settings → Connect an AI assistant** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth warrantydrawer`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `expiring_soon`, `find_items`, `item_details`, `drawer_summary`, `recall_check`.
+3. Ask in plain words. Tools: `expiring_soon`, `find_items`, `item_details`, `drawer_summary`, `recall_check`, `add_item`, `update_item`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
